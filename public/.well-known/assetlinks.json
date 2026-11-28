@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.catatankeuangan1.twa",
+        "sha256_cert_fingerprints": ["C5:A9:D6:9D:57:BE:B0:E0:0F:AE:56:A5:BE:7F:08:1A:6C:88:C1:64:D9:03:EB:3C:8C:83:16:D4:8C:CB:11:8E"]
+      }
+    }]
